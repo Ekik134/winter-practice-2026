@@ -1,0 +1,5 @@
+bear.png - кролик
+gift.png - конфетка
+tree.png - цветок
+battery.png - батарейка
+fuse.png - предохранитель
